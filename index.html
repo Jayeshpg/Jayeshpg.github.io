@@ -47,12 +47,12 @@
       background: linear-gradient(135deg, var(--accent), var(--accent2));
       box-shadow: 0 8px 20px rgba(124,92,255,0.35);
     }
-    .brand h1{font-size:15px; margin:0;}
-    .brand p{margin:0; color:var(--muted); font-size:12px;}
+    .brand h1{font-size:18px; margin:0;} /* Increased font size */
+    .brand p{margin:0; color:var(--muted); font-size:14px;} /* Increased font size */
     .navlinks{display:flex; gap:14px; flex-wrap:wrap; justify-content:flex-end;}
     .navlinks a{
       text-decoration:none;
-      font-size:13px;
+      font-size:14px; /* Increased font size */
       color:var(--muted);
       padding:8px 10px;
       border-radius:12px;
@@ -77,7 +77,7 @@
     .kicker{
       display:inline-flex; align-items:center; gap:10px;
       color:var(--muted);
-      font-size:13px;
+      font-size:14px; /* Increased font size */
     }
     .dot{
       width:9px; height:9px; border-radius:50%;
@@ -86,7 +86,7 @@
     }
     .headline h2{
       margin:0;
-      font-size:34px;
+      font-size:40px; /* Increased font size */
       line-height:1.1;
       letter-spacing:-0.5px;
     }
@@ -100,7 +100,7 @@
       margin:0;
       color:var(--muted);
       max-width:70ch;
-      font-size:15px;
+      font-size:17px; /* Increased font size */
     }
     .cta{
       display:flex; gap:12px; flex-wrap:wrap;
@@ -143,8 +143,11 @@
       .card.span4{grid-column: span 4;}
       .headline h2{font-size:42px;}
     }
-    .card h3{margin:0 0 6px; font-size:16px;}
-    .card p{margin:0; color:var(--muted); font-size:14px;}
+    .card h3{
+      margin:0 0 6px;
+      font-size:18px; /* Increased font size */
+    }
+    .card p{margin:0; color:var(--muted); font-size:15px;}
     .pillrow{margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;}
     .pill{
       font-size:12px;
@@ -157,7 +160,7 @@
     .section-title{
       margin:26px 6px 10px;
       color:rgba(233,236,255,0.95);
-      font-size:14px;
+      font-size:16px; /* Increased font size */
       letter-spacing:0.5px;
       text-transform:uppercase;
     }
@@ -179,6 +182,15 @@
       padding:2px 6px;
       border-radius:8px;
       border:1px solid var(--border);
+    }
+
+    /* Empty placeholder images for products */
+    .product-image {
+      width: 100%;
+      height: 180px;
+      background-color: #333;
+      border-radius: 12px;
+      margin-bottom: 12px;
     }
   </style>
 </head>
@@ -214,11 +226,14 @@
           <a class="btn" href="mailto:my_mail_id@gmail.com?subject=Inquiry%20from%20GitHub%20Page">Email</a>
           <a class="btn" href="tel:+919999999999">Call</a>
         </div>
-        <div class="small">Tip: You can replace the title/branding with your name anytime.</div>
       </div>
 
+      <!-- Add a category title here -->
+      <div class="section-title" id="products">Product Categories</div>
       <div class="grid" id="products">
         <div class="card span6">
+          <!-- Empty image placeholder -->
+          <div class="product-image"></div>
           <h3>Potentiometer Linearity Tester</h3>
           <p>
             A purpose-built tester to validate potentiometer linearity across travel,
@@ -232,6 +247,8 @@
         </div>
 
         <div class="card span6">
+          <!-- Empty image placeholder -->
+          <div class="product-image"></div>
           <h3>0–5V → CAN Bus Converter Module</h3>
           <p>
             Converts an analog voltage input into CAN bus messages. Voltage range and CAN mapping
@@ -245,6 +262,8 @@
         </div>
 
         <div class="card span4">
+          <!-- Empty image placeholder -->
+          <div class="product-image"></div>
           <h3>PLC Programming</h3>
           <p>PLC logic design, implementation, and commissioning support for industrial automation.</p>
           <div class="pillrow">
@@ -255,6 +274,8 @@
         </div>
 
         <div class="card span4">
+          <!-- Empty image placeholder -->
+          <div class="product-image"></div>
           <h3>Product Development</h3>
           <p>Indigenous design mindset — focusing on reliability, maintainability, and practical manufacturability.</p>
           <div class="pillrow">
@@ -265,6 +286,8 @@
         </div>
 
         <div class="card span4">
+          <!-- Empty image placeholder -->
+          <div class="product-image"></div>
           <h3>Custom Builds</h3>
           <p>Need a custom signal conditioning board, interface module, or test jig? I can build it.</p>
           <div class="pillrow">
