@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DIY Electronics | Portfolio</title>
+  <meta name="description" content="DIY electronics engineer building indigenous electronic products: Potentiometer Linearity Tester, 0–5V to CAN module, PLC programming & development." />
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#121a33;
+      --card2:#0f1630;
+      --text:#e9ecff;
+      --muted:#a9b0d6;
+      --accent:#7c5cff;
+      --accent2:#00d4ff;
+      --border:rgba(255,255,255,0.10);
+      --shadow: 0 10px 30px rgba(0,0,0,0.35);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background:
+        radial-gradient(1200px 600px at 10% 10%, rgba(124,92,255,0.25), transparent 60%),
+        radial-gradient(900px 500px at 90% 20%, rgba(0,212,255,0.18), transparent 55%),
+        radial-gradient(700px 500px at 50% 100%, rgba(124,92,255,0.18), transparent 55%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+    a{color:inherit}
+    .wrap{max-width:1080px; margin:0 auto; padding:28px 18px 60px;}
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 16px;
+      border:1px solid var(--border);
+      border-radius:16px;
+      background:rgba(18,26,51,0.6);
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow);
+      position: sticky; top: 14px; z-index: 10;
+    }
+    .brand{display:flex; gap:12px; align-items:center;}
+    .logo{
+      width:38px; height:38px; border-radius:12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 8px 20px rgba(124,92,255,0.35);
+    }
+    .brand h1{font-size:15px; margin:0;}
+    .brand p{margin:0; color:var(--muted); font-size:12px;}
+    .navlinks{display:flex; gap:14px; flex-wrap:wrap; justify-content:flex-end;}
+    .navlinks a{
+      text-decoration:none;
+      font-size:13px;
+      color:var(--muted);
+      padding:8px 10px;
+      border-radius:12px;
+      border:1px solid transparent;
+    }
+    .navlinks a:hover{
+      color:var(--text);
+      border-color: var(--border);
+      background: rgba(255,255,255,0.04);
+    }
+
+    .hero{padding:34px 8px 10px; display:grid; gap:18px;}
+    .headline{
+      display:grid;
+      gap:10px;
+      padding:26px 22px;
+      border-radius:22px;
+      border:1px solid var(--border);
+      background: linear-gradient(180deg, rgba(18,26,51,0.70), rgba(15,22,48,0.55));
+      box-shadow: var(--shadow);
+    }
+    .kicker{
+      display:inline-flex; align-items:center; gap:10px;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .dot{
+      width:9px; height:9px; border-radius:50%;
+      background: var(--accent2);
+      box-shadow: 0 0 0 6px rgba(0,212,255,0.10);
+    }
+    .headline h2{
+      margin:0;
+      font-size:34px;
+      line-height:1.1;
+      letter-spacing:-0.5px;
+    }
+    .headline h2 span{
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .headline p{
+      margin:0;
+      color:var(--muted);
+      max-width:70ch;
+      font-size:15px;
+    }
+    .cta{
+      display:flex; gap:12px; flex-wrap:wrap;
+      margin-top:8px;
+    }
+    .btn{
+      text-decoration:none;
+      display:inline-flex; align-items:center; gap:10px;
+      padding:11px 14px;
+      border-radius:14px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,0.04);
+      color:var(--text);
+      font-size:14px;
+    }
+    .btn:hover{background: rgba(255,255,255,0.07);}
+    .btn.primary{
+      border-color: transparent;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color:#071022;
+      font-weight:700;
+    }
+    .btn.primary:hover{filter:brightness(1.02);}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:14px;
+      margin-top:16px;
+    }
+    .card{
+      grid-column: span 12;
+      padding:18px 18px;
+      border-radius:18px;
+      border:1px solid var(--border);
+      background: rgba(18,26,51,0.55);
+      box-shadow: var(--shadow);
+    }
+    @media (min-width: 860px){
+      .card.span6{grid-column: span 6;}
+      .card.span4{grid-column: span 4;}
+      .headline h2{font-size:42px;}
+    }
+    .card h3{margin:0 0 6px; font-size:16px;}
+    .card p{margin:0; color:var(--muted); font-size:14px;}
+    .pillrow{margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;}
+    .pill{
+      font-size:12px;
+      color:rgba(233,236,255,0.9);
+      padding:7px 10px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,0.03);
+    }
+    .section-title{
+      margin:26px 6px 10px;
+      color:rgba(233,236,255,0.95);
+      font-size:14px;
+      letter-spacing:0.5px;
+      text-transform:uppercase;
+    }
+    .contact{
+      display:grid; gap:10px;
+    }
+    .contact .row{
+      display:flex; gap:10px; flex-wrap:wrap;
+    }
+    .footer{
+      margin-top:22px;
+      color:rgba(169,176,214,0.85);
+      font-size:12px;
+      text-align:center;
+    }
+    .small{font-size:12px; color:var(--muted);}
+    code{
+      background: rgba(0,0,0,0.25);
+      padding:2px 6px;
+      border-radius:8px;
+      border:1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>DIY Electronics Engineer</h1>
+          <p>Indigenous product development • CAN • PLC</p>
+        </div>
+      </div>
+      <div class="navlinks">
+        <a href="#products">Products</a>
+        <a href="#skills">Expertise</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div class="headline">
+        <div class="kicker"><span class="dot"></span>Building indigenous electronics products — from prototype to deployment</div>
+        <h2>I design and build <span>practical electronics</span> for real-world use.</h2>
+        <p>
+          I’m a DIY electronics engineer working on indigenous product development — including a
+          <b>Potentiometer Linearity Tester</b>, a <b>0–5V → CAN Bus Converter</b>, and <b>PLC programming & development</b>.
+          If you want a custom module or integration, reach out.
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" href="#contact">Contact me</a>
+          <a class="btn" href="mailto:my_mail_id@gmail.com?subject=Inquiry%20from%20GitHub%20Page">Email</a>
+          <a class="btn" href="tel:+919999999999">Call</a>
+        </div>
+        <div class="small">Tip: You can replace the title/branding with your name anytime.</div>
+      </div>
+
+      <div class="grid" id="products">
+        <div class="card span6">
+          <h3>Potentiometer Linearity Tester</h3>
+          <p>
+            A purpose-built tester to validate potentiometer linearity across travel,
+            helping with QA, calibration, and diagnostics.
+          </p>
+          <div class="pillrow">
+            <span class="pill">Testing & QA</span>
+            <span class="pill">Instrumentation</span>
+            <span class="pill">Calibration</span>
+          </div>
+        </div>
+
+        <div class="card span6">
+          <h3>0–5V → CAN Bus Converter Module</h3>
+          <p>
+            Converts an analog voltage input into CAN bus messages. Voltage range and CAN mapping
+            can be customized as per your requirement.
+          </p>
+          <div class="pillrow">
+            <span class="pill">CAN</span>
+            <span class="pill">Embedded</span>
+            <span class="pill">Industrial integration</span>
+          </div>
+        </div>
+
+        <div class="card span4">
+          <h3>PLC Programming</h3>
+          <p>PLC logic design, implementation, and commissioning support for industrial automation.</p>
+          <div class="pillrow">
+            <span class="pill">Automation</span>
+            <span class="pill">Ladder / ST</span>
+            <span class="pill">Commissioning</span>
+          </div>
+        </div>
+
+        <div class="card span4">
+          <h3>Product Development</h3>
+          <p>Indigenous design mindset — focusing on reliability, maintainability, and practical manufacturability.</p>
+          <div class="pillrow">
+            <span class="pill">Prototyping</span>
+            <span class="pill">BOM</span>
+            <span class="pill">Iteration</span>
+          </div>
+        </div>
+
+        <div class="card span4">
+          <h3>Custom Builds</h3>
+          <p>Need a custom signal conditioning board, interface module, or test jig? I can build it.</p>
+          <div class="pillrow">
+            <span class="pill">Signal conditioning</span>
+            <span class="pill">Interfaces</span>
+            <span class="pill">Test fixtures</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-title" id="skills">Expertise</div>
+      <div class="grid">
+        <div class="card span6">
+          <h3>Core Areas</h3>
+          <p>
+            Embedded interfaces • CAN bus integration • Analog signal handling • Test & measurement • PLC programming
+          </p>
+          <div class="pillrow">
+            <span class="pill">CAN protocols</span>
+            <span class="pill">Analog → Digital</span>
+            <span class="pill">Industrial systems</span>
+            <span class="pill">Documentation</span>
+          </div>
+        </div>
+
+        <div class="card span6">
+          <h3>What I can deliver</h3>
+          <p>
+            Prototype + iteration, wiring/bring-up support, integration guidance, and well-documented handover.
+            (You can add links to your repos here as you upload them.)
+          </p>
+          <div class="pillrow">
+            <span class="pill">Prototype</span>
+            <span class="pill">Integration</span>
+            <span class="pill">Support</span>
+            <span class="pill">Handover docs</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-title" id="contact">Contact</div>
+      <div class="grid">
+        <div class="card span12 contact">
+          <h3>Reach me</h3>
+          <p>
+            Phone: <a href="tel:+919999999999"><b>999 999 9999</b></a><br/>
+            Email: <a href="mailto:my_mail_id@gmail.com"><b>my_mail_id@gmail.com</b></a>
+          </p>
+          <div class="row">
+            <a class="btn primary" href="mailto:my_mail_id@gmail.com?subject=Project%20Inquiry&body=Hi%2C%0A%0AI%27m%20reaching%20out%20regarding%20your%20electronics%20products%20and%20services.%0A%0AProject%20details%3A%0A-%20%0A%0AThanks!">Email with template</a>
+            <a class="btn" href="tel:+919999999999">Call now</a>
+          </div>
+          <p class="small">
+            Note: putting your phone/email publicly can attract spam. If you want, you can replace the phone number
+            with a Google Form link later.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer">
+        © <span id="year"></span> • Built with GitHub Pages • Simple single-file site (<code>index.html</code>)
+      </div>
+    </section>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
